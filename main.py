@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "In my defense, * * * * * looked like five tiny stars asking to be wished on every minute, not once a month."
+ENTRY = "In my defense, * * * * * looked like five tiny stars begging to be wished on every minute, not once a month."
 
 
 def main() -> None:
